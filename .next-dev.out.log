@@ -1,0 +1,25 @@
+
+> kuesioner-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.30.176.1:3000
+✓ Ready in 1295ms
+Creating turbopack project { dir: 'C:\\kuesioner-app-main', testMode: true }
+
+ GET /api/admin/export 500 in 1963ms (next.js: 1607ms, application-code: 357ms)
+ GET /api/admin/submissions/test-id/file?kind=image 500 in 994ms (next.js: 975ms, application-code: 20ms)
+ GET /api/admin/summary 500 in 2.1s (next.js: 2.0s, application-code: 44ms)
+ GET /admin 500 in 1489ms (next.js: 1463ms, application-code: 27ms)
+✓ Compiled in 1061ms
+ GET /api/admin/summary 401 in 164ms (next.js: 118ms, application-code: 46ms)
+ GET /api/admin/export 401 in 534ms (next.js: 500ms, application-code: 33ms)
+ GET /admin 307 in 756ms (next.js: 174ms, application-code: 582ms)
+ GET /api/admin/submissions/test-id/file?kind=image 401 in 1485ms (next.js: 1459ms, application-code: 26ms)
+ GET /admin 307 in 115ms (next.js: 12ms, application-code: 103ms)
+ GET /api/questions 200 in 246ms (next.js: 228ms, application-code: 19ms)
+ GET / 200 in 860ms (next.js: 773ms, application-code: 87ms)
+  Reload env: .env
+  Reload env: .env
+[?25h

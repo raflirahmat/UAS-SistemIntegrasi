@@ -1,0 +1,74 @@
+⨯ Error: DATABASE_URL belum diset.
+    at <unknown> (src\lib\prisma.ts:13:9)
+  11 |
+  12 | if (!connectionString) {
+> 13 |   throw new Error("DATABASE_URL belum diset.");
+     |         ^
+  14 | }
+  15 |
+  16 | const pool = {
+  page: '/api/admin/summary'
+}
+⨯ Error: DATABASE_URL belum diset.
+    at <unknown> (src\lib\prisma.ts:13:9)
+  11 |
+  12 | if (!connectionString) {
+> 13 |   throw new Error("DATABASE_URL belum diset.");
+     |         ^
+  14 | }
+  15 |
+  16 | const pool = {
+  page: '/api/admin/export'
+}
+⨯ Error: DATABASE_URL belum diset.
+    at <unknown> (src\lib\prisma.ts:13:9)
+  11 |
+  12 | if (!connectionString) {
+> 13 |   throw new Error("DATABASE_URL belum diset.");
+     |         ^
+  14 | }
+  15 |
+  16 | const pool =
+⨯ Error: DATABASE_URL belum diset.
+    at <unknown> (src\lib\prisma.ts:13:9)
+  11 |
+  12 | if (!connectionString) {
+> 13 |   throw new Error("DATABASE_URL belum diset.");
+     |         ^
+  14 | }
+  15 |
+  16 | const pool = {
+  page: '/admin'
+}
+⨯ Error: DATABASE_URL belum diset.
+    at <unknown> (src\lib\prisma.ts:13:9)
+  11 |
+  12 | if (!connectionString) {
+> 13 |   throw new Error("DATABASE_URL belum diset.");
+     |         ^
+  14 | }
+  15 |
+  16 | const pool = {
+  page: '/api/admin/submissions/test-id/file'
+}
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:513:16)
+    at Auth (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:5363:204)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\kuesioner-app-main\.next\dev\server\chunks\ssr\node_modules_11ro42p._.js:527:16)
+    at Auth (C:\kuesioner-app-main\.next\dev\server\chunks\ssr\node_modules_11ro42p._.js:12762:202)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:513:16)
+    at Auth (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:5363:204)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:513:16)
+    at Auth (C:\kuesioner-app-main\.next\dev\server\chunks\node_modules_@auth_core_0mqqeto._.js:5363:204)
+[31m[auth][error][0m MissingSecret: Please define a `secret`. Read more at https://errors.authjs.dev#missingsecret
+    at assertConfig (C:\kuesioner-app-main\.next\dev\server\chunks\ssr\node_modules_11ro42p._.js:527:16)
+    at Auth (C:\kuesioner-app-main\.next\dev\server\chunks\ssr\node_modules_11ro42p._.js:12762:202)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at listOnTimeout (node:internal/timers:567:9)
+    at process.processTimers (node:internal/timers:541:7)
