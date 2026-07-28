@@ -10,7 +10,7 @@ Aplikasi kuesioner berbasis Next.js App Router, TypeScript, Prisma, dan PostgreS
    npm install
    ```
 
-2. Salin `.env.example` menjadi `.env.local`, lalu isi semua variable sesuai lingkungan lokal.
+2. Salin `.env.example` menjadi `.env`, lalu isi semua variable sesuai lingkungan lokal.
 
 3. Jalankan migrasi Prisma:
 
@@ -44,7 +44,7 @@ Aplikasi kuesioner berbasis Next.js App Router, TypeScript, Prisma, dan PostgreS
    http://localhost:3000/api/auth/callback/google
    ```
 
-7. Salin Client ID dan Client Secret ke `.env.local`.
+7. Salin Client ID dan Client Secret ke `.env`.
 
 Untuk production, ganti origin dan callback URL dengan domain production, misalnya:
 
@@ -81,3 +81,26 @@ Halaman dan API publik tetap tidak memerlukan login:
 - `/`
 - `/api/submit`
 - `/api/questions`
+
+## Perbaikan yang Sudah Dilakukan
+
+- Mengatasi warning hydration mismatch di root layout dengan menambahkan `suppressHydrationWarning` pada elemen `<html>` dan `<body>`. Error sebelumnya muncul karena ada atribut eksternal seperti `processed_...="true"` yang ditambahkan ke `<body>` sebelum React selesai hydrate.
+- Mengganti konfigurasi database agar aplikasi memakai `DATABASE_URL` Prisma yang ada di `.env`.
+- Menjalankan `npx prisma generate` ulang agar Prisma Client sesuai dengan schema terbaru.
+- Menerapkan migration ke database Prisma baru dengan `npx prisma migrate deploy`. Dua migration yang berhasil diterapkan:
+  - `20260422085155_init`
+  - `20260728051246_init_google_oauth`
+- Memastikan status database sudah sesuai schema dengan `npx prisma migrate status`.
+- Memastikan build aplikasi berhasil dengan `npm.cmd run build`.
+
+Catatan: jalankan development server dari folder project ini:
+
+```text
+C:\Users\A485\Desktop\kuesioner-app-main\kuesioner-app-uas
+```
+
+Jika admin masih error setelah mengganti `.env`, hentikan server lama dengan `Ctrl + C`, lalu jalankan ulang:
+
+```bash
+npm run dev
+```
